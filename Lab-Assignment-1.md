@@ -17,29 +17,29 @@ The Summary of the Lab Assignment 1 is:
  Screenshot of the GitHub desktop:      
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/githubdesktop.png)     
 
- Screenshot of the Git Bash:    
+ Screenshot of Git Bash:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/gitbash.png)    
 
- Screenshot of the Zenhub:    
+ Screenshot of Zenhub:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/zenhub.png)    
 
- Screenshot of the Android Studeio:    
+ Screenshot of Android Studio:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/androidstudio.png)    
 
- Screenshot of the Intellij:    
+ Screenshot of Intellij:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/intellij1.png)    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/intellij.png)    
 
- Screenshot of the Pycharm:    
+ Screenshot of Pycharm:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/pycharm.png)    
 
- Screenshot of the Sbt:    
+ Screenshot of Sbt:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/sbt.png)    
 
- Screenshot of the Apache Spark:    
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/apachespark.png)    
+ Screenshot of Apache Spark:    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/apache-spark.png)    
 
- Screenshot of the Python3:    
+ Screenshot of Python3:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/python3.png)    
 
  Screenshot of the running Tensorflow script:    
