@@ -15,10 +15,10 @@ The Summary of the Lab Assignment 1 is:
 
 **Screenshots**    
  Screenshot of the GitHub desktop:      
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/githubdesktop.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/gitbash.png)     
 
  Screenshot of Git Bash:    
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/gitbash.png)    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/gitshell.png)    
 
  Screenshot of Zenhub:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/zenhub.png)    
