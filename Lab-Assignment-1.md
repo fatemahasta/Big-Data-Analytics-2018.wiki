@@ -56,7 +56,7 @@ edition.
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/pycharm.png) 
 PyCharm is an Integrated Development Environment (IDE) used in computer
 programming, specifically for the Python language. It is developed by
-the Czech company JetBrains.[2] It provides code analysis, a graphical
+the Czech company JetBrains. It provides code analysis, a graphical
 debugger, an integrated unit tester, integration with version control
 systems (VCSes), and supports web development with Django.   
 
@@ -79,7 +79,7 @@ Cassandra.
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/python3.png)
 Python is an interpreted, object-oriented programming language similar
 to PERL, that has gained popularity because of its clear syntax and
-readability. ... Python was created by Guido van Rossum, a former
+readability. Python was created by Guido van Rossum, a former
 resident of the Netherlands, whose favorite comedy group at the time was
 Monty Python's Flying Circus.    
 
@@ -87,7 +87,7 @@ Monty Python's Flying Circus.
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/tensorflow.png)  
 TensorFlow is an open-source software library for dataflow programming
 across a range of tasks. It is a symbolic math library, and also used
-for machine learning applications such as neural networks.[3] It is used
+for machine learning applications such as neural networks. It is used
 for both research and production at Google,‍ often replacing its
 closed-source predecessor, DistBelief.TensorFlow was developed by the
 Google Brain team for internal Google use. It was released under the
