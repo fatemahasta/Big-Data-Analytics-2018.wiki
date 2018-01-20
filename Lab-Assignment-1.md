@@ -1,8 +1,8 @@
 Member 1 Name: Fatema Hasta     
-Class id: 7    
+Class id: 5    
 
 Member 2 Name: Mentey,Satya Venkata Ranga Janaki Sriram         
-Class id: 16   
+Class id: 12   
 
 ICP team ID: 4-1 
 
