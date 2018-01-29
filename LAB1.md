@@ -13,9 +13,18 @@ ScreenShots
 
 1. Input movielens dataset
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Input.png)
+
+In the give programming assignment, we have taken the movie lens where the users provided ratings for movie along it got itemid and timestamp. With the above information, We need to find the user who has rated movies more than 25 times.
+
 2.Code
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Code.png)
+1) We have created a spark program with above movie dataset as input. We have read the input as the textfile and then we split the userid based on the columns and reduced the userid by reduceByKey making them distinct userids.
+2) We have sorted the distinct userid based on the number of times they have appeared in the dataset
+
 3.All the Outputs
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output.png)
+We have performed the actions and transformation. The actions are saved in the outputs test3 and Sorted_userid
+
 4. Required Output
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output25.png)
+We have taken the Sorted_userid and took all the userid which have rated a movie more than 25 times and saved in the test3 output
