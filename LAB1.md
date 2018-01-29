@@ -44,9 +44,9 @@ We have performed the actions and transformation. The actions are saved in the o
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output25.png)     
 We have taken the Sorted_userid and took all the userid which have rated a movie more than 25 times and saved in the test3 output.     
 
-Github:    
-Create 2 (Source and Documentation) directories in local GitHub.Put the source code of question (1)under Source directory in the local windowsGithuband sync it to remote Github.Include the documentation in the wiki page.
+Github: GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as wikis and basic task management tools for every project.     
 
+Below are the screenshots for creation of github.    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Saving%20in%20Github%20Remote.png)
 
 Created LAB1 as Github upload Folder.
@@ -62,6 +62,7 @@ All the output folders are uploaded to the Documentation folder.
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20remote%20push.png)
 Pushed all the file to origin file destination. 
+
 
 
 
