@@ -35,9 +35,16 @@ We have taken the Sorted_userid and took all the userid which have rated a movie
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Saving%20in%20Github%20Remote.png)
 
+Created LAB1 as Github upload Folder.
+
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20Remote.png)
+Added Source and Documentation.
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Source.png)
+All the code have been uploaded to the Source folder
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output%20in%20Github.png)
+All the output folders are uploaded to the Documentation folder.
+
+
 
