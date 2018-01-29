@@ -41,7 +41,10 @@ In the give programming assignment, we have taken the movie lens where the users
 We have performed the actions and transformation. The actions are saved in the outputs test3 and Sorted_userid     
 
 4. Required Output     
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output25.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/output1.png)        
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/output2.png) 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/output3.png) 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/output4.png) 
 We have taken the Sorted_userid and took all the userid which have rated a movie more than 25 times and saved in the test3 output.     
 
 Github: GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as wikis and basic task management tools for every project.     
