@@ -63,6 +63,48 @@ All the output folders are uploaded to the Documentation folder.
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20remote%20push.png)
 Pushed all the file to origin file destination. 
 
+Zenhub: ZenHub extension interacts with GitHub in two ways: by fetching metadata from the API – like Issue titles, Milestones, and Pull Request titles – and then “injecting” project management features into the GitHub interface on the front end. Your code is never touched.     
+
+The first issue is Duplicate values.    
+
+The second issue is Variable mismatch.    
+
+The third issue is input out of bounds.    
+
+The fourth issue is sorting of input data.    
+
+The fifth issue is creating new users and check their number of ratings for movies.    
+
+![Issue 1](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/issue1.png)    
+
+![Issue 2](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/issue2.png)    
+
+![Issue 3](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/issue3.png)    
+
+![Issue 4](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/issue4.png)    
+
+![Issue 5](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/issue5.png)   
+
+Milestones: Thress milestones are created which are Increment1, increment2 and increment3.    
+![Milestone 1](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/milestone1.png)    
+![Milestone 2](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/milestone2.png)    
+![Milestone 3](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/milestone3.png)    
+
+Board Creation: Board with different issues and pipelines.    
+![board](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/board.png)   
+
+Analytics graph: Here we have the burndown charts for all the 3 increments.    
+![Burndown chart for increment 1](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/increment1BurndownChart.png)    
+![Burndown chart for increment 2](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/increment2BurndownChart.png)       
+![Burndown chart for increment 3](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/increment3BurndownChart.png)     
+
+References:    
+https://www.zenhub.com/    
+https://github.com/     
+https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/     
+
+Link to Source Code:
+https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB1     
 
 
 
