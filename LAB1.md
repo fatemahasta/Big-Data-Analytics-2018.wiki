@@ -46,5 +46,8 @@ All the code have been uploaded to the Source folder
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output%20in%20Github.png)
 All the output folders are uploaded to the Documentation folder.
 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20remote%20push.png)
+Pushed all the file to origin file destination. 
+
 
 
