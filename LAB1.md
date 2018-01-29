@@ -29,4 +29,15 @@ We have performed the actions and transformation. The actions are saved in the o
 
 4. Required Output
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output25.png)
-We have taken the Sorted_userid and took all the userid which have rated a movie more than 25 times and saved in the test3 output
+We have taken the Sorted_userid and took all the userid which have rated a movie more than 25 times and saved in the test3 output.
+
+2) Create 2 (Source and Documentation) directories in local GitHub.Put the source code of question (1)under Source directory in the local windowsGithuband sync it to remote Github.Include the documentation in the wiki page.
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Saving%20in%20Github%20Remote.png)
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20Remote.png)
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Source.png)
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output%20in%20Github.png)
+
