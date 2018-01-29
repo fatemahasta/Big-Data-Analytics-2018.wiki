@@ -50,21 +50,28 @@ We have taken the Sorted_userid and took all the userid which have rated a movie
 Github: GitHub is a Git repository hosting service, but it adds many of its own features. While Git is a command line tool, GitHub provides a Web-based graphical interface. It also provides access control and several collaboration features, such as wikis and basic task management tools for every project.     
 
 Below are the screenshots for creation of github.    
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Saving%20in%20Github%20Remote.png)
 
-Created LAB1 as Github upload Folder.
+Creation of Github remote repository:     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/repoCreation.png)   
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20Remote.png)
-Added Source and Documentation.
+Cloning of Github repo:     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/repoClone.png)     
+  
+Created LAB1 as Github upload Folder.    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Saving%20in%20Github%20Remote.png)    
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Source.png)
-All the code have been uploaded to the Source folder
+Added Source and Documentation.:      
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20Remote.png)     
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output%20in%20Github.png)
-All the output folders are uploaded to the Documentation folder.
+All the code have been uploaded to the Source folder     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Source.png)     
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20remote%20push.png)
-Pushed all the file to origin file destination. 
+All the screenshots folders are uploaded to the Documentation folder.     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Output%20in%20Github.png)    
+
+Pushed all the data to remote github repository.    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB1/Documentation/Github%20remote%20push.png)     
+
 
 Zenhub: ZenHub extension interacts with GitHub in two ways: by fetching metadata from the API – like Issue titles, Milestones, and Pull Request titles – and then “injecting” project management features into the GitHub interface on the front end. Your code is never touched.     
 
