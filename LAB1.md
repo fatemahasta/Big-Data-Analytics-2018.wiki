@@ -6,7 +6,9 @@ Class id: 12
 
 ICP team ID: 4-1
 
-1.Spark Programming
+The Objective of the Lab Assignment 1 is:
+
+Spark Programming
 Download the movielens dataset from the following link -https://grouplens.org/datasets/movielens/100k/Please use the u.data file in the dataset as your input file.The input file contains 100000 movie ratings by 943 users on 1682 items. The data is randomly ordered. This is a tab separated list of "user id | item id | rating | timestamp". Write Spark Transformations and Actions to find the users who have rated more than 25 items.Input: u.data file from the movielens dataset.Output: List of (userid of the user who has rated more than 25 items, Number of items that he has rated)
 
 ScreenShots
