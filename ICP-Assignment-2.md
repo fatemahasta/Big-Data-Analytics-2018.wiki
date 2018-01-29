@@ -4,7 +4,9 @@ Class id: 4
 Member 2 Name: Mentey,Satya Venkata Ranga Janaki Sriram         
 Class id: 12   
 
-ICP team ID: 4-1 
+ICP team ID: 4-1   
+
+Contribution: We both contributed equally towards this assignment.
 
 The Objective of the ICP Assignment 2 is:  
 * To write a spark program to group the words in a given text file based on their starting letters      
@@ -47,8 +49,10 @@ Output: The output here is the grouping of all the words based on thier starting
     
 Screenshot of Code Snippet: The code is in the file SparkWordCount.scala where we need to first load the input file and use flatMap operation to flatten the input data by splitting it. And then we find out the first character of each word and group words based on the first character of the word. So all the words starting with the same alphabet are grouped together. The output is saved in the output folder in the part-00001 and part-00000 files.      
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP2/Documentation/code.png)    
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP2/Documentation/code1.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP2/Documentation/code1.png)   
 
- Link to Screenshots: https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP2        
+References: https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/        
+
+Link to Source code: https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP2        
 
 
