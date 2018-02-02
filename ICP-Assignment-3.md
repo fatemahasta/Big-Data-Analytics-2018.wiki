@@ -32,12 +32,11 @@ Screenshot of Code Snippet of Linear Regression: The code is in the file LinearR
 Screenshot of Code Snippet of K-Means Clustering: The code is in the file kMeansClustering.scala where we need to first load the input file and then set the number of clusters and iterations. We have taken 3 and 4 clusters and ten evaluated our model. We then train our model and calculate the Within Set Sum of Squared Errors and then we display the clustering of points on the training data. We have calculated the clusters for 3 and 4 number of clusters.     
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K-Means%20Snipp.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D3%20code%20sNIP.png)
 
 
 Output(Linear Regression):     
-The output of the program is an output folder named data which has LinearRegressionWithSGDModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Training mean square error and Test mean square error as follows:  
-
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D4%20Code%20Snipp.png)  
+The output of the program is an output folder named data which has LinearRegressionWithSGDModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Training mean square error and Test mean square error as follows:    
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/L-Reg%20O:p.png)
   
