@@ -33,22 +33,22 @@ Screenshot of Code Snippet of K-Means Clustering: The code is in the file kMeans
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K-Means%20Snipp.png)
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D3.png)
-
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
 
 Output(Linear Regression):     
 The output of the program is an output folder named data which has LinearRegressionWithSGDModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Training mean square error and Test mean square error as follows:  
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D4%20Code%20Snipp.png)  
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D3%20code%20sNIP.png)  
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/L-Reg%20O:p.png)
+  
 
 Output(K-Means Clustering):     
 The output of the program is an output folder named data which has KMeansModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Within Set Sum of Squared Errors and the Clusters with no of clusters as 3 and 4 as follows:
 
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/L-Reg%20O:p.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D3.png)
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
      
 
    
