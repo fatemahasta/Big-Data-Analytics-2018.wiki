@@ -45,9 +45,9 @@ The output of the program is an output folder named data which has LinearRegress
 Output(K-Means Clustering):     
 The output of the program is an output folder named data which has KMeansModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Within Set Sum of Squared Errors and the Clusters with no of clusters as 3 and 4 as follows:
 
-
+Number of Cluster=3
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D3.png)
-
+Number of Cluster=4
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
      
 
