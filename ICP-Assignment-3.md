@@ -33,6 +33,7 @@ Screenshot of Code Snippet of K-Means Clustering: The code is in the file kMeans
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K-Means%20Snipp.png)
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D3%20code%20sNIP.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D4%20Code%20Snipp.png)
 
 
 Output(Linear Regression):     
