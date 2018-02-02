@@ -14,12 +14,15 @@ The Objective of the ICP Assignment 3 is:
 
 Linear Regression:      
 Linear regression is a linear approach for modeling the relationship between a scalar dependent variable y and one or more independent variables denoted as X. The case of one independant variable is called simple linear regression.      
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Linear%20Regression.png)
 
 K-means Clustering
-k-means Clustering is a popular data mining algorithm. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space.        
+k-means Clustering is a popular data mining algorithm. k-means clustering aims to partition n observations into k clusters in which each observation belongs to the cluster with the nearest mean, serving as a prototype of the cluster. This results in a partitioning of the data space. 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/KMeans.png)       
   
 Input (Linear Regression and K-means Clustering):    
-The input in the program is an input file with 3D Road Network (North Jutland, Denmark) data. The screenshot of the input has been given below. The input file is named as 'input'.     
+The input in the program is an input file with 3D Road Network (North Jutland, Denmark) data. The screenshot of the input has been given below. The input file is named as 'input'. 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Input.png)    
     
        
 Screenshot of Code Snippet of Linear Regression: The code is in the file LinearRegressionwithSGD.scala where we need to first load the input file and then divide the data set into training and test data set and then we train the model using the training data set and calculate the training mean square error. We then evaluate the model using the test data set and then compute the test mean square error. We then save and load the model for further future use.  
@@ -31,6 +34,10 @@ The output of the program is an output folder named data which has LinearRegress
 
 Output(K-Means Clustering):     
 The output of the program is an output folder named data which has KMeansModel folder with two folders data and metadata. We have taken the screenshots of the output displayed on the console and the values and results of Within Set Sum of Squared Errors and the Clusters with no of clusters as 3 and 4 as follows:
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D3.png)
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
      
 
    
