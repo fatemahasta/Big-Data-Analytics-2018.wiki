@@ -47,8 +47,10 @@ The output of the program is an output folder named data which has KMeansModel f
 
 **Number of Cluster=3**
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D3.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/K%3D3.png)
 **Number of Cluster=4**
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/k%3D4.png)
      
 
    
