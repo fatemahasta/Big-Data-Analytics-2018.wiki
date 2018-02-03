@@ -52,7 +52,9 @@ The output of the program is an output folder named data which has KMeansModel f
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Output%20K%3D4.png)
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/k%3D4.png)
      
+Comparison Table:
 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/Comparsion.png)
    
     
 
