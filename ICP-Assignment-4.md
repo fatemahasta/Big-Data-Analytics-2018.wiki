@@ -14,7 +14,7 @@ The Objective of the ICP Assignment 3 is:
 Confusion Matrix:         
 A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known.      
      
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP3/Documentation/matrix.png)    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP4/Documentation/matrix.png)    
 
 There are some basic terms to understand in a confusion matrix. They are,    
 True Positive (TP): These are cases in which we predicted yes, and it is actually true.    
@@ -38,25 +38,21 @@ Prevalence: Prevalence is how often does the yes condition actually occur in our
                                                    actual yes/total     
      
 Input:    
-The input in the program is a test dataset of 10 records with expected outcomes and a set of predictions.      
-    
+The input in the program is a test dataset of 10 records with expected outcomes and a set of predictions.            
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP4/Documentation/input.png) 
     
        
-Screenshot of Code Snippet:  
-
-
-     
-
-
-
-Output(Linear Regression):     
-The output of the program is the values for he evaluation metrics discussed above.    
-
-
+Screenshot of Code Snippet: In this code we are first converting the string input data into binary data that is ones and zeros. We are considering man as 1.0 and women as 0.0 and converting the input into binary format. We then use the confusionMetrics function to create the confusion matrix for this data and hence calculate the evaluation metrics.     
   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP4/Documentation/code1.png)    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP4/Documentation/code2.png)   
+
+Output:     
+The output of the program is the values for he evaluation metrics discussed above.  
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP4/Documentation/output.png)   
+
 References:    
 http://www.dataschool.io/simple-guide-to-confusion-matrix-terminology/           
-       
 
 Link to Source code:     
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP4/Source              
