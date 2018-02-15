@@ -41,7 +41,8 @@ There are two folders in this project named frames and mainframes and they are i
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/o:p%202.png)
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/O:p%20main%20frames.png)
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/frames.png)  
-
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/Screen%20Shot%202018-02-14%20at%206.27.52%20PM.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/Screen%20Shot%202018-02-14%20at%206.30.28%20PM.png)
 **Image Classification**      
 **Naïve Bayes**    
 The Naive Bayes Classifier technique is based on the so-called Bayesian theorem and is particularly suited when the dimensionality of the inputs is high. Despite its simplicity, Naive Bayes can often outperform more sophisticated classification methods. Naive Bayes classifiers are a family of simple probabilistic classifiers based on applying Bayes' theorem with strong (naive) independence assumptions between the features.     
