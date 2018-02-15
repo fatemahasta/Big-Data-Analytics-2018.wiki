@@ -25,7 +25,7 @@ OpenIMAJ is a set of libraries and tools for multimedia content analysis and con
 **ScreenShots**    
 
 1. **Input Videos**      
-We have given three videos as input based on facial expressions. They are:      
+We have given three videos as input based on facial expressions. They are:   
           
 2. **Code**     
 We have taken 3 emotional expression related videos and we have used OpenImag library and clarifai api to create frames and mainframes. The mainframes are tagged using Clarifai API.      
@@ -46,27 +46,44 @@ A decision tree is a decision support tool that uses a tree-like graph or model 
 
 **ScreenShots**     
 
-1. **Input Videos**:       
-We have training and test data images in train and test data folders. The data is about images of four different categories as follows:        
+1. **Input Images**:       
+We have training and test data images in train and test data folders. The data is about images of four different categories as follows:      
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/input.png)   
+  
           
 2. **Code**     
 Here we are using 3 algorithms to classify the test dataset by training the model using the train data set.     
 
 Naïve Bayes code:     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/naivebayes.png)     
 
-Random Forest code:     
+Random Forest code:   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/randomforest.png)     
 
-Decision Trees:     
+Decision Trees:    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/decisiontrees.png)    
 
-      
 3. **All the Outputs**     
-There are three folders in this project named nbmodel, rfmodel, dcmodel and they are in their respective folders Naive Bayes, Random Forest and Decision trees. Below are the screenshots of the mainframes for the confusion matrix of the 3 algorithms.    
+There are three folders in this project named nbmodel, rfmodel, dcmodel and they are in their respective folders Naive Bayes, Random Forest and Decision trees. Below are the screenshots of the mainframes for the confusion matrix of the 3 algorithms. 
+
+Naïve Bayes code:     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputnaivebayes.png)     
+
+Random Forest code:   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputdecisiontree.png)     
+
+Decision Trees:    
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputrandomforest.png)    
+   
 
 The accuracies of  each algorithm is:
-Naïve Bayes:     
-Random Forest:     
-Decision Trees:     
+Naïve Bayes: 44%
+Random Forest: 33.6%   
+Decision Trees: 36.2% 
 
+**Conclusion:**
+We can therefore conclude that naivebayes performed better than random forest and decision trees but when we compare random forest and decision tree, decision tree performed better.    
 
 **References**:    
 https://www.clarifai.com/developer/        
