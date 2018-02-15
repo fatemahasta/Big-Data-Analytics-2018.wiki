@@ -67,13 +67,13 @@ Decision Trees:
 3. **All the Outputs**     
 There are three folders in this project named nbmodel, rfmodel, dcmodel and they are in their respective folders Naive Bayes, Random Forest and Decision trees. Below are the screenshots of the mainframes for the confusion matrix of the 3 algorithms. 
 
-Naïve Bayes code:     
+Naïve Bayes output:     
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputnaivebayes.png)     
 
-Random Forest code:   
+Random Forest output:   
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputdecisiontree.png)     
 
-Decision Trees:    
+Decision Trees output:    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputrandomforest.png)    
    
 
