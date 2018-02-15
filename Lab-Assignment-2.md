@@ -9,7 +9,7 @@ ICP team ID: 4-1
 **Contribution:**     
  We both contributed equally towards this assignment.       
 
-**The Objective of the Lab Assignment 1 is:**      
+**The Objective of the Lab Assignment 2 is:**      
 * Build a simple application to give the summary of a video(choose threevideosrelated to your project)by using Clarifai API. Using OpenImg Library to the key-frame images from the clarifai API.      
 
 * Classify the images collected from videos or dataset(for your project) using classification algorithms     
