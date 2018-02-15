@@ -77,12 +77,14 @@ Decision Trees output:
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/outputrandomforest.png)    
    
 
-The accuracies of  each algorithm is:
-Naïve Bayes: 44%
-Random Forest: 33.6%   
-Decision Trees: 36.2% 
+The accuracies of  each algorithm is:     
+Naïve Bayes: 44%     
+Random Forest: 33.6%        
+Decision Trees: 36.2%      
 
 **Conclusion:**
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/table.png)    
+
 We can therefore conclude that naivebayes performed better than random forest and decision trees but when we compare random forest and decision tree, decision tree performed better.    
 
 **References**:    
