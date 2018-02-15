@@ -35,7 +35,7 @@ We have taken 3 emotional expression related videos and we have used OpenImag li
 There are two folders in this project named frames and mainframes and they are in their respective folders. Below are the screenshots of the mainframes for the three input videos.     
 
 **Image Classification**      
-**Naïve Bayes **    
+**Naïve Bayes**    
 The Naive Bayes Classifier technique is based on the so-called Bayesian theorem and is particularly suited when the dimensionality of the inputs is high. Despite its simplicity, Naive Bayes can often outperform more sophisticated classification methods. Naive Bayes classifiers are a family of simple probabilistic classifiers based on applying Bayes' theorem with strong (naive) independence assumptions between the features.     
 
 **Random Forest**     
