@@ -102,7 +102,5 @@ http://openimaj.org/
 
 **Link to Source Code:**
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB2
-https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB2              
-
 
 
