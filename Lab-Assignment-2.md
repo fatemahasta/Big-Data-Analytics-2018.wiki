@@ -47,7 +47,7 @@ A decision tree is a decision support tool that uses a tree-like graph or model 
 **ScreenShots**     
 
 1. **Input Images**:       
-We have training and test data images in train and test data folders. The data is about images of four different categories as follows:      
+We have training and test data images in train and test data folders. The data is about images of ten different categories as follows: "angry", "contempt", "disgust", "excited", "fear", "happy", "neutral", "sad", "scared", "surprise"         
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/input.png)   
   
