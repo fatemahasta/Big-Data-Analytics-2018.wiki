@@ -26,13 +26,21 @@ OpenIMAJ is a set of libraries and tools for multimedia content analysis and con
 
 1. **Input Videos**      
 We have given three videos as input based on facial expressions. They are:   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/I:p.png)
           
 2. **Code**     
 We have taken 3 emotional expression related videos and we have used OpenImag library and clarifai api to create frames and mainframes. The mainframes are tagged using Clarifai API.      
-     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/Keyframe.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/Imageannot.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/clarifai.png)    
 
 3. **All the Outputs**     
-There are two folders in this project named frames and mainframes and they are in their respective folders. Below are the screenshots of the mainframes for the three input videos.     
+There are two folders in this project named frames and mainframes and they are in their respective folders. Below are the screenshots of the mainframes for the three input videos.   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/o:p%2011.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/o:p%201.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/o:p%202.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/O:p%20main%20frames.png)
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/frames.png)  
 
 **Image Classification**      
 **Naïve Bayes**    
