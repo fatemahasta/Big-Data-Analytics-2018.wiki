@@ -53,13 +53,6 @@ Here the actual class was surprise and the predicted class was angry.
 **Confusion Matrix**     
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP5/Documentation/outputdecisiontree.png)      
 
-
-
-**Conclusion:**
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB2/Documentation/table.png)    
-
-We can therefore conclude that naivebayes performed better than random forest and decision trees but when we compare random forest and decision tree, decision tree performed better.    
-  
               
 **Link to Source Code:**
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP5
