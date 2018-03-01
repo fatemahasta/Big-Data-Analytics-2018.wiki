@@ -91,7 +91,7 @@ https://clarifai.com/developer/docs/
 ![Application for Home Page](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/HomePage.png)   
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/Camera.png)
 
-**Web Application for Item: ** 
+**Web Application for Item**     
 Here the name of the item will be displayed depending on the highest percentage prediction result.   
 ![Application for Identification of item](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/ItemIdentify.png)   
 
