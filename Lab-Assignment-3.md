@@ -88,18 +88,18 @@ https://clarifai.com/developer/docs/
 
 **Web Applications:**    
 **Web Application for Home Page:** Here the user will have two options to choose from: Either he can select camera to click a photograph or he can use Gallery to upload a photograph from his phone gallery. Once he chooses this the photo will appear on the page.    
-![Application for Home Page](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/HomePage.png)   
-![](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/Camera.png)
+![Application for Home Page](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/HomePage.png)   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/Camera.png)
 
 **Web Application for Item: ** 
 Here the name of the item will be displayed depending on the highest percentage prediction result.   
-![Application for Identification of item](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/ItemIdentify.png)   
+![Application for Identification of item](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/ItemIdentify.png)   
 
 **Web Application for ItemFound:**   
 Once we click on the Identify Item button, all the different image names captured by clarifai api will be displayed with their probable percentage prediction values.   
-![Application for Values for items identified](https://github.com/fatemahasta/CS5551_fatemahasta_labassignments/blob/master/LAB3/Documentation/ItemValues.png)  
+![Application for Values for items identified](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/ItemValues.png)  
 
-**2. Image classification (fuzzy) and object detection through the Spark API**     
+2. **Image classification (fuzzy) and object detection through the Spark API**  
 
 **ScreenShots**    
 
