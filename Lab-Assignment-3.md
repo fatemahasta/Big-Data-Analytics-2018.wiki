@@ -81,7 +81,7 @@ We observed that the classes happy and angry have more number of images being cl
 According to this, we can observe that Random Forest performs best. We then have Decision tree and then naive bayes at the  later stage.     
             
 **Android application**        
-**1. Image classification/object detection using Clarifei API https://www.clarifai.com/api     **
+1. **Image classification/object detection using Clarifei API https://www.clarifai.com/api**
 
 I have used Clarifai API to identify details of the image.   
 https://clarifai.com/developer/docs/    
