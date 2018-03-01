@@ -104,13 +104,20 @@ Once we click on the Identify Item button, all the different image names capture
 **ScreenShots**    
 
 1. **Input**      
-Here we have an image as an input either clicked by camera or chosen from photo-gallery.
+Here we have an image as an input either clicked by camera or chosen from photo-gallery. We have selected a flower image from the gallery.      
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/input.png)     
 
 2. **Code**     
-Here we are using fuzzy classification to detect possible values for the object that is fuzzy possible values along with predictions.     
+Here we are using fuzzy classification to detect possible values for the object that is fuzzy possible values along with predictions. We have predicted values for the flower image.     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/code.png)      
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/code1.png)     
 
 3. **Output**     
-Here we get the fuzzy values for the the image chosen using spark API.     
+Here we get the fuzzy values for the the image chosen using spark API. It is correctly detected as a flower with 98% accuracy. The other possible predictions are color, nature, flaura.       
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/output1.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/output2.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/output3.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB3/Documentation/SPARKANDROID/output4.png)     
 
 **Link to Source Code**      
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB3         
