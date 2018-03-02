@@ -21,7 +21,7 @@ c. Absolute Mean Square Loss Difference.
 **Linear Regression**     
 Linear regression is a linear approach for modeling the relationship between a scalar dependent variable y and one or more independent variables denoted as X. The case of one independant variable is called simple linear regression.    : 
    
-**Tensorflow** 
+**Tensorflow**      
 TensorFlow is an open-source software library for data flow programming across a range of tasks. It is a symbolic math library, and also used for machine learning applications such as neural networks.     
 
 **Deep Learning**     
