@@ -18,38 +18,48 @@ TensorFlow is an open-source software library for data flow programming across a
 Deep learning is part of a broader family of machine learning methods based on learning data representations, as opposed to task-specific algorithms. Learning can be supervised, semi-supervised or unsupervised.      
 
 **Comparison between Logistic and Softmax Regression**      
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/diff.png)      
 
+**Explain placeholders and feed_dict**        
+
+**Placeholders**    
+A placeholder is simply a variable that we will assign data to at a later date. It allows us to create our operations and build our computation graph, without needing the data. In TensorFlow terminology, we then feed data into the graph through these placeholders.           
+Placeholders can also have multiple dimensions, allowing for storing arrays. In the following example, we create a 3 by 2 matrix, and store some numbers in it. Example,     
+x = tf.placeholder("float", [None, 3])     
+
+**feed_dict**      
+Lets understand feed_dict with an example.      
+
+import tensorflow as tf       
+
+x = tf.placeholder("float", None)      
+y = x * 2      
+
+with tf.Session() as session:      
+    result = session.run(y, feed_dict={x: [1, 2, 3]})      
+    print(result)      
+First, we import tensorflow as normal. Then we create a placeholder called x, i.e. a place in memory where we will store value later on. Then, we create a Tensor called, which is the operation of multiplying x by 2. Note that we haven’t defined any initial values for x yet. We now have an operation (y) defined, and can now run it in a session. We create a session object, and then run just the y variable. Running y requires knowledge about the values of x. We define these inside the feed_dict argument to run. We state here that the values of x are [1, 2, 3]. We run y, giving us the result of [2, 4, 6].        
+
+**Input**     
+We have taken MNIST data set which is a data set of handwritten digits.     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/input.png)      
   
 **Screenshot of Code Snippet of Linear Regression**: 
-The code is in the file LinearRegression.py where we are applying tensorflow to a linear regression equation. Linspace in python returns the number of spaces evenly w.r.t the interval. Similar to arranging data but instead of step it uses sample number.     
-We are using Gradient Descent Optimizer to minimize the cost and fit the line to our data. We the calculate the training cost. We then run our testing equation on our model and calculate the testing cost and Absolute mean square loss difference.     
+There are two python files: mnist_test.py and mnist_train.py. For training the data, we first load the data and perform softmax classification on this data i.e (w*x)+b and plot histograms and graphs for our model using tensorboard.    
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP7/Documentation/code.png)     
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP7/Documentation/code1.png)   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/traincode.png)     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/testcode.png)   
 
-We even added some noise in the training data by using the function np.normal.random which creates a random number and disrupts the input data which creates noise.     
+**Output**      
+The output shows the accuracy of the model which is 90.55% which is not that great but fair enough as comapared to 99.7% accuracy which is the highest obtained for MNIST data set.     
+Accuracy: 90.55%      
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP7/Documentation/code2.png)  
-
-**Output**       
-
-Here we display the:      
-Training cost before noise: 6.84     
-Testing cost before noise: 0.54     
-Absolute mean square loss difference before noise: 0.54      
-
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP7/Documentation/output.png)  
-
-Training cost after noise: 6.66     
-Testing cost after noise: 8.37     
-Absolute mean square loss difference cost after noise: 1.66    
-  
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP7/Documentation/ouput1.png)  
-
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/output.png)  
+     
 **Observations**      
-What we observed is that once the noise was added in the training data, the testing cost increased and the Absolute mean square loss difference cost also increased which shows noise was added and it disrupted  the training data.     
+The output shows the accuracy of the model which is 90.55% which is not that great but fair enough as comapared to 99.7% accuracy which is the highest obtained for MNIST data set.        
 
 **Link to Source code**     
-https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP7/Source              
+https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP8/Source              
 
 
