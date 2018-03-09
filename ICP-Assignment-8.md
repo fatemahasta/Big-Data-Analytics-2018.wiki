@@ -8,24 +8,17 @@ Class id: 12
 
 **Contribution**: We both contributed equally towards this assignment.
 
-**The Objective of the ICP Assignment 3 is**  
-* Write a Tensor Flow program for the following Task.     
-Implement Linear Regression for the given data     
-trX = np.linespace(0,10,100)     
-trY = 4*trX+6     
-and report its     
-a. Training cost     
-b. Testing cost      
-c. Absolute Mean Square Loss Difference.     
-
-**Linear Regression**     
-Linear regression is a linear approach for modeling the relationship between a scalar dependent variable y and one or more independent variables denoted as X. The case of one independant variable is called simple linear regression.    : 
+**The Objective of the ICP Assignment 8 is**  
+* Write a TensorFlow program for the following Task. Implement SoftMax Classification for MNIST Dataset and report its accuracy. Show the tensor board for the task.       
    
 **Tensorflow**      
 TensorFlow is an open-source software library for data flow programming across a range of tasks. It is a symbolic math library, and also used for machine learning applications such as neural networks.     
 
 **Deep Learning**     
 Deep learning is part of a broader family of machine learning methods based on learning data representations, as opposed to task-specific algorithms. Learning can be supervised, semi-supervised or unsupervised.      
+
+**Comparison between Logistic and Softmax Regression**      
+
   
 **Screenshot of Code Snippet of Linear Regression**: 
 The code is in the file LinearRegression.py where we are applying tensorflow to a linear regression equation. Linspace in python returns the number of spaces evenly w.r.t the interval. Similar to arranging data but instead of step it uses sample number.     
