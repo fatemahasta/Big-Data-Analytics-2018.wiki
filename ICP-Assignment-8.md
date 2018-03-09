@@ -38,7 +38,7 @@ y = x * 2
 with tf.Session() as session:      
     result = session.run(y, feed_dict={x: [1, 2, 3]})      
     print(result)      
-First, we import tensorflow as normal. Then we create a placeholder called x, i.e. a place in memory where we will store value later on. Then, we create a Tensor called, which is the operation of multiplying x by 2. Note that we haven’t defined any initial values for x yet. We now have an operation (y) defined, and can now run it in a session. We create a session object, and then run just the y variable. Running y requires knowledge about the values of x. We define these inside the feed_dict argument to run. We state here that the values of x are [1, 2, 3]. We run y, giving us the result of [2, 4, 6].        
+First, we import tensorflow as normal. Then we create a placeholder called x, i.e. a place in memory where we will store value later on. Then, we create a tensor which is the operation of multiplying x by 2. We haven’t defined any initial values for x yet. We now have an operation 'y' defined, and can now run it in a session. We create a session object, and then run just the y variable. Running y requires knowledge about the values of x. We define these inside the feed_dict argument to run. We state here that the values of x are [1, 2, 3]. We run y, giving us the result of [2, 4, 6].        
 
 **Input**     
 We have taken MNIST data set which is a data set of handwritten digits.     
@@ -54,8 +54,15 @@ There are two python files: mnist_test.py and mnist_train.py. For training the d
 The output shows the accuracy of the model which is 90.55% which is not that great but fair enough as comapared to 99.7% accuracy which is the highest obtained for MNIST data set.     
 Accuracy: 90.55%      
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/output.png)  
-     
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/output.png)    
+
+**Tensorboard**      
+![Histogram](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/histogram.png)      
+
+![Graph](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/Tensorboard.png)    
+
+![Cross Entropy](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/crossentropy.png)      
+
 **Observations**      
 The output shows the accuracy of the model which is 90.55% which is not that great but fair enough as comapared to 99.7% accuracy which is the highest obtained for MNIST data set.        
 
