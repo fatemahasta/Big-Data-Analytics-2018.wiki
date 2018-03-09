@@ -59,7 +59,7 @@ Accuracy: 90.55%
 **Tensorboard**      
 ![Histogram](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/histogram.png)      
 
-![Graph](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/Tensorboard.png)    
+![Graph](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/tensorboard.png)    
 
 ![Cross Entropy](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP8/Documentation/crossentropy.png)      
 
