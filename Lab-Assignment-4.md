@@ -98,10 +98,11 @@ We are displaying the histogram, graph and cross-entropy visualization for our m
 
 **Observations**      
 The output shows the accuracy of the model which is 90.65% which is not that great but fair enough.        
-Histogram:
-Graph:
-Entropy: 
 
+Graph: Here in the graph as you can see we have a number of nodes and some are hidden and some visible. We also have sub-nodes that is alpha, weights and biases. We also have some dependencies between nodes like data dependencies and control dependencies.          
+
+Entropy: This cross entropy graph shows us a deteriorating nature of the model. If we can see the entropy graph has a negetive slope, one of the values increase when the other decreases.     
+ 
 **Link to Source code**     
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB4/Source              
 
