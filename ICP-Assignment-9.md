@@ -35,8 +35,8 @@ We have a CNN model with 2 convoluational layers and one fully connected output 
 
 **Output**      
 Initially we ran AdamOptimizer and checked its accuracy values. We then ran AdaGradoptimizer and compared the accuracy values of both.      
-AdamOptimizer : 93% accuracy
-AdaGradoptimizer: 47% accuracy   
+AdamOptimizer : 93% accuracy     
+AdaGradoptimizer: 47% accuracy      
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/adamopt.png)    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/adagradopt.png)      
@@ -44,22 +44,24 @@ AdaGradoptimizer: 47% accuracy
 We then changed the filter values to 16, 36 and 128 and compared both the optimizers and observed their accuracy values.           
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/adamfilter.png)    
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/adafilter.png)      
-AdamOptimizer : 89% accuracy
-AdaGradoptimizer: 18% accuracy     
+AdamOptimizer : 89% accuracy     
+AdaGradoptimizer: 18% accuracy         
 
 **Observations**      
 Comparing the accuracy of both the optimizers, we can conclude that Adamoptimizer has performed really well as it has great and high accuracy values before and after changing filters as compared to AdaGradoptimizer.       
 
-**Tensorboard**      
-![Histogram](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/histogram.png)      
+**Tensorboard**        
 
-![Graph](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/tensorboard.png)    
+Graph: Here in the graph as you can see we have a number of nodes and some are hidden and some visible. We also have sub-nodes that is alpha, weights and biases. We also have some dependencies between nodes like data dependencies and control dependencies.     
+![Graph](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/tensorboard.png)         
 
+Entropy: This cross entropy graph shows us a deteriorating nature of the model. If we can see the entropy graph has a negetive slope, one of the values increase when the other decreases.     
 ![Cross Entropy](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/crossentropy.png)      
-
+ 
+![Histogram](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP9/Documentation/histogram.png)      
 
 
 **Link to Source code**     
-https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP8/Source              
+https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/ICP9/Source              
 
 
