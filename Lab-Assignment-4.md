@@ -32,7 +32,7 @@ Softmax function calculates the probabilities distribution of the event over ‘
 **Linear Regression**      
 
 **Data Set**     
-The data set used in this assignment is 10 classes of different emotional expressions. The classes are images of ten different categories as follows: "angry", "contempt", "disgust", "excited", "fear", "happy", "neutral", "sad", "scared", "surprise". Each class contains about 50 images for testing and training both.       
+The data set used in this assignment is 5 classes of different emotional expressions. The classes are images of ten different categories as follows: "angry","disgust","happy","sad","surprise". Each class contains about 300 images for testing and training both.       
 
 **Input**      
 We  have taken two text files as input. One file has our training features of our dataset (features1.txt) and the other file has the test features (testfeatures1.txt) of our dataset. These files contains the features extracted from the images using Image Classification done in previous lab assignments.      
@@ -68,27 +68,25 @@ Looking at the plot there is hardly any correlation between the dataset. Althoug
 **Softmax Classification**      
 
 **Data Set**     
-The data set used in this assignment is 10 classes of different emotional expressions. The classes are images of ten different categories as follows: "angry", "contempt", "disgust", "excited", "fear", "happy", "neutral", "sad", "scared", "surprise". Each class contains about 50 images for testing and training both.       
+The data set used in this assignment is 5 classes of different emotional expressions. The classes are images of ten different categories as follows: "angry","disgust","happy","sad","surprise". Each class contains about 300 images for testing and training both.       
 
 **Input**      
 We have taken 4 files of data of type ubyte.gz. Two of them are training data labels and images and two of them are testing data labels and images.          
-We first had two folders of training and testing data and each folder has 10 classes of facial expressions. We then converted this data using a python code into the ubute.gz format.      
+We first had two folders of training and testing data and each folder has 5 classes of facial expressions. We then converted this data using a python code into the ubyte.gz format.      
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/input.png)     
 
 **Screenshot of Code Snippet of Softmax classification**: 
 The code has two files training and testing files. Using our dataset we train our model using softmax classification and calculate summaries for visualization on tensorboard. In the test file we are testing our data and calculating the accuracy.      
 
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/train.png)   
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/test.png)   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/code.png)   
 
 **Output**       
 
-Accuracy value: 90.65%   
-The output shows the accuracy of the model which is 90.65% which is not that great but fair enough.         
+Accuracy value: 15%   
+The output shows the accuracy of the model which is 15% which is very low.         
             
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/output.png)   
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/output1.png)   
 
 **Tensorboard**      
 We are displaying the histogram, graph and cross-entropy visualization for our model.     
@@ -97,7 +95,7 @@ We are displaying the histogram, graph and cross-entropy visualization for our m
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/entropy.png)   
 
 **Observations**      
-The output shows the accuracy of the model which is 90.65% which is not that great but fair enough.        
+The output shows the accuracy of the model which is 15% which is very low.        
 
 Graph: Here in the graph as you can see we have a number of nodes and some are hidden and some visible. We also have sub-nodes that is alpha, weights and biases. We also have some dependencies between nodes like data dependencies and control dependencies.          
 
