@@ -83,8 +83,8 @@ The code has two files training and testing files. Using our dataset we train ou
 
 **Output**       
 
-Accuracy value: 15%   
-The output shows the accuracy of the model which is 15% which is very low.         
+Accuracy value: 44%   
+The output shows the accuracy of the model which is 44% which is low.         
             
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/output.png)   
 
@@ -95,7 +95,7 @@ We are displaying the histogram, graph and cross-entropy visualization for our m
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/entropy.png)   
 
 **Observations**      
-The output shows the accuracy of the model which is 15% which is very low.        
+The output shows the accuracy of the model which is 44% which is low.        
 
 Graph: Here in the graph as you can see we have a number of nodes and some are hidden and some visible. We also have sub-nodes that is alpha, weights and biases. We also have some dependencies between nodes like data dependencies and control dependencies.          
 
