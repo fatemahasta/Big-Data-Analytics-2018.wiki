@@ -86,7 +86,7 @@ The code has two files training and testing files. Using our dataset we train ou
 Accuracy value: 44%   
 The output shows the accuracy of the model which is 44% which is low.         
             
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/output.png)   
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB4/Documentation/Softmax/output.jpeg)   
 
 **Tensorboard**      
 We are displaying the histogram, graph and cross-entropy visualization for our model.     
