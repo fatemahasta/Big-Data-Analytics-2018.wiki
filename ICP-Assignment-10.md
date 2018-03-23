@@ -31,6 +31,7 @@ It does classify the test image correctly with the highest score of 67%
 
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP10/Documentation/output1.png)     
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP10/Documentation/output2.png)                 
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP10/Documentation/output3.png)                 
 
 **Observations**      
 We observe that class rose is giving the highest prediction score for the test image.           
