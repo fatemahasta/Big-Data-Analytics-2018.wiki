@@ -101,8 +101,8 @@ The accuracy shows an increasing trend.
 ![Cross Entropy](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB5/Documentation/INCEPTION/acccross.png)             
 
 **Activations**           
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP10/Documentation/activations.png)             
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/ICP10/Documentation/activations1.png)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB5/Documentation/INCEPTION/activations.png)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB5/Documentation/INCEPTION/activations1.png)             
 
 **Histogram**          
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB5/Documentation/INCEPTION/trainingops3.png)            
