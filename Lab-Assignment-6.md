@@ -87,13 +87,13 @@ We are basically using our labels.txt file to dynamically identify faces in real
 Predictions of three expressions are given below:      
 
 The image which was actually a happy face image is predicted as happy with the highest probability as 93.3%           
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/happy.jpeg)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/happy.jpeg)             
  
 The image which was actually a sad face image is predicted as sad with the highest probability as 13.7%            
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/sad.jpeg)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/sad.jpeg)             
     
 The image which was actually a angry face image is predicted as angry with the highest probability as 9.8%          
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/angry.jpg)              
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/angry.jpg)              
               
 **Observations**      
 We observe that:        
