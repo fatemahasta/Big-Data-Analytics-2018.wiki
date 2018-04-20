@@ -49,7 +49,7 @@ We have created an android application having images from every class. Here are 
 
 The image which was actually a disgust image is predicted as disgust with the highest probability as 43.6%           
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Disgust.jpg)             
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Disgust1.jpg)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Surprise1.jpg)             
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/disgust.png)               
 
 The image which was actually a happy image is predicted as happy with the highest probability as 53.6%            
@@ -59,7 +59,7 @@ The image which was actually a happy image is predicted as happy with the highes
 
 The image which was actually a surprise image is predicted as surprise with the highest probability as 96.07%          
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Surprise.jpg)             
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Surprise.jpg)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Disgust1.jpg)             
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/surprise.png)                        
               
 **Observations**      
