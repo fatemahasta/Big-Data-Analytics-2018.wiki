@@ -93,7 +93,7 @@ The image which was actually a sad face image is predicted as sad with the highe
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/sad.jpeg)             
     
 The image which was actually a angry face image is predicted as angry with the highest probability as 9.8%          
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/angry.jpg)              
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-lite/angry.jpeg)              
               
 **Observations**      
 We observe that:        
