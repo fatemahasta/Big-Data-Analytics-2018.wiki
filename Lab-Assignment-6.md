@@ -26,6 +26,40 @@ A Convolutional Neural Network (CNN) is comprised of one or more convolutional l
 
 **Data Set**       
 The data set used in this assignment is 5 classes of different emotional expressions. The classes are images of 5 different categories as follows: "angry","disgust","happy","sad","surprise". Each class contains about 300 images.          
+
+**SPARK**
+**Data Set**         
+The data set used in this assignment is 5 classes of different emotional expressions. The classes are images of 5 different categories as follows: "angry","disgust","happy","sad","surprise". Each class contains about 300 images.      
+
+We have taken our dataset mentioned above of facial expressions with 5 classes:"angry","disgust","happy","sad","surprise". We have taken a few images from these classes for our android application to give the class of our image along with its probability.           
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/input.png)             
+  
+**Screenshot of Code Snippet**        
+We are basically using spark API to classify our image among one of the classes. It also gives the probability or accuracy value of the class it predicted.                 
+         
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/code.png)             
+
+**Output**      
+We have created an android application having images from every class. Here are outputs of 3 classes with success values. They are "Disgust", "happy", "surprise".               
+
+The image which was actually a disgust image is predicted as disgust with the highest probability as 43.6%           
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Disgust.jpg)             
+              
+
+The image which was actually a happy image is predicted as happy with the highest probability as 53.6%            
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Happy.jpg)             
+              
+
+The image which was actually a surprise image is predicted as surprise with the highest probability as 96.07%          
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Surprise.jpg)             
+                        
+              
+**Observations**      
+We observe that:        
+The image which was actually a disgust image is predicted as disgust with the highest probability as 43.6%        
+The image which was actually a happy image is predicted as happy with the highest probability as 53.6%              
+The image which was actually a disgust image is predicted as disgust with the highest probability as 96.07%           
+
                 
 **FLASK**       
 
