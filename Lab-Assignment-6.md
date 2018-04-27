@@ -138,8 +138,15 @@ The image which was actually a happy image is predicted as happy with the highes
 The image which was actually a sad image is predicted as sad with the highest probability as 13.7%              
 The image which was actually a angry image is predicted as angry with the highest probability as 9.8%           
 
-Comparison between the two:
+Comparison between the three:      
 
+For Spark Client Web server:      
+
+We observe that:        
+The image which was actually a disgust image is predicted as disgust with the highest probability as 93%        
+The image which was actually a happy image is predicted as happy with the highest probability as 94%              
+The image which was actually a surprise image is predicted as surprise with the highest probability as 91%      
+   
 For Flask Client Web server:
 
 We observe that:        
@@ -154,7 +161,7 @@ The image which was actually a happy image is predicted as happy with the highes
 The image which was actually a sad image is predicted as sad with the highest probability as 13.7%              
 The image which was actually a angry image is predicted as angry with the highest probability as 9.8%           
 
-Hence For both the common class taken is Happy. So Tensorflow lite moel gives us a better accuracy of 93.3% than Flask model which gives us an accuracy value of 53.6%.       
+Hence For both the common class taken is Happy. So Tensorflow lite moel gives us a better accuracy of 93.3% than Flask model which gives us an accuracy value of 53.6%. But spark gives the best accuracy with 94%.           
 
 **Link to Source code**     
 https://github.com/fatemahasta/Big-Data-Analytics-2018/tree/master/LAB6/Source              
