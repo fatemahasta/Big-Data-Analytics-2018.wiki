@@ -42,23 +42,26 @@ We are basically using spark API to classify our image among one of the classes.
 **Output**      
 We have created an android application having images from every class. Here are outputs of 3 classes with success values. They are "Disgust", "happy", "surprise".               
 
-The image which was actually a disgust image is predicted as disgust with the highest probability as 43.6%           
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Disgust.jpg)             
+The image which was actually a disgust image is predicted as disgust with the highest probability as 93%           
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Disgust.jpg)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Surprise1.jpg)             
               
 
-The image which was actually a happy image is predicted as happy with the highest probability as 53.6%            
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Happy.jpg)             
+The image which was actually a happy image is predicted as happy with the highest probability as 94%            
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Happy.jpg)       
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Happy1.jpg)                   
               
 
-The image which was actually a surprise image is predicted as surprise with the highest probability as 96.07%          
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/tensorflow-cnn-web/Surprise.jpg)             
+The image which was actually a surprise image is predicted as surprise with the highest probability as 91%          
+
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Surprise.jpg)             ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Disgust1.jpg)             
                         
               
 **Observations**      
 We observe that:        
-The image which was actually a disgust image is predicted as disgust with the highest probability as 43.6%        
-The image which was actually a happy image is predicted as happy with the highest probability as 53.6%              
-The image which was actually a disgust image is predicted as disgust with the highest probability as 96.07%           
+The image which was actually a disgust image is predicted as disgust with the highest probability as 93%        
+The image which was actually a happy image is predicted as happy with the highest probability as 94%              
+The image which was actually a surprise image is predicted as surprise with the highest probability as 91%           
 
                 
 **FLASK**       
