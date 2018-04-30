@@ -43,8 +43,8 @@ We are basically using spark API to classify our image among one of the classes.
 **Output**      
 We have created an android application having images from every class. Here are outputs of 3 classes with success values. They are "Disgust", "happy", "surprise".               
 
-The image which was actually a disgust image is predicted as disgust with the highest probability as 93%           
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Disgust.jpg)             
+The image which was actually a disgust image is predicted as disgust with the highest probability as 93%       
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Disgust.jpg)                
 ![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/Surprise1.jpg)             
               
 
