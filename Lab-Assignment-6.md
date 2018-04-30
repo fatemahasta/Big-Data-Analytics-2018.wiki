@@ -32,7 +32,8 @@ The data set used in this assignment is 5 classes of different emotional express
 The data set used in this assignment is 5 classes of different emotional expressions. The classes are images of 5 different categories as follows: "angry","disgust","happy","sad","surprise". Each class contains about 300 images.      
 
 We have taken our dataset mentioned above of facial expressions with 5 classes:"angry","disgust","happy","sad","surprise". We have taken a few images from these classes for our android application to give the class of our image along with its probability.           
-![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/input.png)             
+![](https://github.com/fatemahasta/Big-Data-Analytics-2018/blob/master/LAB6/Documentation/Spark/input.png) 
+            
   
 **Screenshot of Code Snippet**        
 We are basically using spark API to classify our image among one of the classes. It also gives the probability or accuracy value of the class it predicted.                 
